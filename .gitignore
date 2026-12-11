@@ -1,0 +1,18 @@
+# OS / editor junk
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+# Logs and local environment files
+*.log
+.env
+.env.*
+
+# Archives / large reference material
+*.zip
+
+# If the Next.js form backend is added later
+node_modules/
+.next/

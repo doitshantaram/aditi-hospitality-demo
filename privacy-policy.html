@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy | Aditi Hospitality Services</title>
+  <meta name="description" content="Privacy Policy for the Aditi Hospitality Services website.">
+  <meta name="theme-color" content="#064C6B">
+  <script>
+    // Apply the saved theme before paint to avoid a flash of the wrong colours.
+    (function () {
+      try {
+        var saved = localStorage.getItem('ahs-theme');
+        var dark = saved ? saved === 'dark' : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+        if (dark) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+          document.documentElement.setAttribute('data-bs-theme', 'dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="canonical" href="https://aditihospitality.in/privacy-policy.html">
+  <link rel="icon" type="image/png" href="assets/logos/favicon.png">
+  <link rel="apple-touch-icon" href="assets/logos/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="policy-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header sticky-top">
+    <nav class="navbar navbar-expand-lg" aria-label="Main navigation">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="index.html" aria-label="Aditi Hospitality Services – home">
+          <img src="assets/logos/ahs-logo-360.png" alt="AHS – Aditi Hospitality Services logo" class="brand-logo" width="122" height="48">
+          <span class="brand-text"><strong>ADITI</strong><small>HOSPITALITY SERVICES</small></span>
+        </a>
+        <div class="d-flex align-items-center gap-2 ms-auto">
+          <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode">
+            <svg class="icon theme-icon-moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>
+            <svg class="icon theme-icon-sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          </button>
+          <a class="btn btn-outline-brand" href="index.html">Back to Website</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" class="container policy-content py-5">
+    <p class="eyebrow">Aditi Hospitality Services</p>
+    <h1 class="section-title mb-4">Privacy Policy</h1>
+    <p class="policy-draft"><strong>Draft notice:</strong> this policy is a working draft and must be reviewed and approved by the business (and a legal adviser where appropriate) before publishing.</p>
+
+    <h2>Information we collect</h2>
+    <p>When you contact us through this website, you may provide your full name, mobile number, email address, company or organisation and details of your service enquiry.</p>
+
+    <h2>How we use information</h2>
+    <p>Enquiry information is used to respond to your request, understand your service requirements and communicate with you about potential services.</p>
+
+    <h2>Sharing and security</h2>
+    <p>We do not intentionally sell enquiry information. Reasonable steps should be taken to protect the information you share; no method of transmission over the internet can be guaranteed completely secure.</p>
+
+    <h2>Data retention</h2>
+    <p>Retention periods have not been confirmed yet. [DATA_RETENTION_POLICY]</p>
+
+    <h2>Third-party services</h2>
+    <p>This website may link to or embed third-party services such as Google Maps and Google Fonts. Their own privacy policies apply to those services.</p>
+
+    <h2>Your choices</h2>
+    <p>You can request access to, correction of, or deletion of the enquiry information you have shared with us by contacting the business.</p>
+
+    <h2>Contact</h2>
+    <p>For privacy questions, contact: <a href="mailto:aditiservices2213@gmail.com">aditiservices2213@gmail.com</a></p>
+
+    <a class="btn btn-brand mt-3" href="index.html">Back to Website</a>
+  </main>
+
+  <footer class="site-footer mt-5">
+    <div class="container footer-bottom">
+      <p class="mb-0">&copy; <span id="year"></span> Aditi Hospitality Services. All rights reserved.</p>
+      <ul class="list-unstyled mb-0 footer-legal">
+        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+        <li><a href="terms-and-conditions.html">Terms &amp; Conditions</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="assets/js/theme.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

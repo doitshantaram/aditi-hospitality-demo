@@ -1,0 +1,30 @@
+type,slug_or_pair,original_files,category_if_verified,is_leather_chair,use_in_website,before_after_verified,notes
+project,project-01,"2025-11-25 (1).jpg",deep,,yes,,Candidate file from the earlier inspection; category supplied by AHS
+project,project-02,"2025-11-25 (2).jpg",deep,,yes,,Candidate file from the earlier inspection; category supplied by AHS
+project,project-03,"2025-11-25.jpg",deep,,yes,,Candidate file from the earlier inspection; category supplied by AHS
+project,project-04,"2025-11-25.png",deep,,yes,,Low resolution (536x712); possible screenshot crop; category supplied by AHS
+project,project-05,"2026-01-22.jpg",office; commercial,,yes,,Category supplied by AHS
+project,project-06,"2026-02-05 (1).jpg",flooring; carpet; commercial,,yes,,Low resolution (512x384); possible screenshot crop; categories supplied by AHS
+project,project-07,"2026-02-05 (2).jpg",office; commercial,,yes,,Low resolution (512x384); possible screenshot crop; categories supplied by AHS
+project,project-08,"2026-02-05 (3).jpg",office; commercial,,yes,,Low resolution (512x384); possible screenshot crop; categories supplied by AHS
+project,project-09,"2026-02-05 (4).jpg",glass; office,,yes,,Category supplied by AHS
+project,project-10,"2026-02-05 (5).jpg",commercial,,yes,,Category supplied by AHS
+project,project-11,"2026-02-05 (6).jpg",commercial,,yes,,Candidate file from the earlier inspection; category supplied by AHS
+project,project-12,"2026-02-05 (7).jpg",,,yes,,Awaiting category
+project,project-13,"2026-02-05 (8).jpg",,,yes,,Awaiting category
+project,project-14,"2026-02-05 (9).jpg",,,yes,,Awaiting category
+project,project-15,"2026-02-05 (10).jpg",,,yes,,Awaiting category
+project,project-16,"2026-02-05 (11).jpg",commercial,,yes,,Category supplied by AHS
+project,project-17,"2026-02-05 (12).jpg",flooring; carpet,,yes,,Category supplied by AHS
+project,project-18,"2026-02-05 (13).jpg",,,yes,,Awaiting category
+project,project-19,"2026-02-05 (14).jpg",flooring; commercial,,yes,,Category supplied by AHS
+project,project-20,"2026-02-05 (15).jpg",flooring,,yes,,Category supplied by AHS
+project,project-21,"2026-02-05 (16).jpg",flooring; commercial,,yes,,Category supplied by AHS
+project,project-22,"2026-02-05 (17).jpg",,,yes,,Awaiting category
+project,project-23,"2026-02-05 (18).jpg",,,yes,,Awaiting category
+project,project-24,"2026-02-05 (19).jpg",,,yes,,Awaiting category
+project,project-25,"2026-02-05 (20).jpg",glass,,yes,,Category supplied by AHS
+project,project-26,"2026-02-05.jpg",flooring; carpet,,yes,,Category supplied by AHS
+before_after,pair-1,"2025-11-25.jpg vs 2025-11-25 (1).jpg",,,candidate,no,Set verified=yes and labels only after review
+before_after,pair-2,"2025-11-25.jpg vs 2025-11-25 (2).jpg",,,candidate,no,Set verified=yes and labels only after review
+before_after,pair-3,"2026-02-05 (6).jpg vs 2026-02-05 (7).jpg",,,candidate,no,Set verified=yes and labels only after review
